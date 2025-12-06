@@ -7,22 +7,43 @@
     <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss"><!-- do not remove this line! -->
     <title>Sabores de Asia</title>
   </head>
-  <body>
-    <div class="uoc-container">
-      <picture>
-        <source srcset="./assets/images/logo.png?as=webp&width=350" type="image/webp" />
-        <img src="./assets/images/logo.png?width=350" alt="Universitat Oberta de Catalunya" class="uoc-logo" />
-      </picture>
-      <h1 class="uoc-title">Sabores de Asia</h1>
-      <p>
-        This is a starter template for the Advanced HTML and CSS Tools courses
-        from the Master's Program in Multimedia Applications and the Master's
-        Program in Web App and Website Development at the Universitat Oberta de
-        Catalunya.
-      </p>
-      <button class="btn btn-primary">Bootstrap funciona</button>
+
+  <body class="home">
+    <header class="header">
+<nav class="navbar navbar-expand-lg header__nav">
+    <div class="container">
+
+      <a class="navbar-brand" href="index.html">Sabores de Asia</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="participantes.html">Ponentes</a>
+          <a class="nav-link" href="jornadas.html">Jornadas</a>
+          <a class="nav-link" href="actividades.html">Actividades</a>
+        </div>
+      </div>
 
     </div>
+  </nav>
+</header>
+
+<main class="home">
+  <section class="poster">  
+    <div class="poster__content">
+      <h1 class="poster__title">Sabores de Asia</h1>
+      <p class="poster__subtitle">Jornadas de Cocina Tradicional</p>
+      <p class="poster__date">12 — 14 de Abril</p>
+      <p class="poster__location">Centro Cultural Oriente</p>
+      <a href="jornadas.html" class="btn btn-primary poster__cta">Más información</a>
+    </div>
+  </section>
+</main>
+
     <include src="./views/footer.html"></include>
     <script type="module" src="./assets/scripts/main.js"></script><!-- do not remove this line! -->
   </body>
