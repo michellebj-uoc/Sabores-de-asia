@@ -16,10 +16,10 @@
     top: 50%;
     transform: translate(-50%, -50%);
     color: white;
-     font-family: variables.$font-title;
+    font-family: variables.$font-title;
     font-size: clamp(2.5rem, 4vw, 4rem);
     font-weight: 700;
-    text-shadow: 0 0 10px rgba(0,0,0,0.4);
+    text-shadow: 0 0 10px rgb(0,0,0,0.4);
   }
 }
 

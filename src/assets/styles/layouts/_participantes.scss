@@ -62,7 +62,7 @@
     color: variables.$text-color;
   }
 
- @container (max-width: 260px) {
+  @container (max-width: 260px) {
     &__name {
       font-size: 1.2rem;
     }

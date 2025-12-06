@@ -5,20 +5,17 @@
 
 .poster {
   display: grid;
+  place-items: center;
   grid-template-columns: repeat(6, 1fr);
   grid-template-rows: repeat(6, minmax(80px, auto));
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
 
   height: 100vh;
   padding: 2rem;
   
   background-image:
     linear-gradient(
-      rgba(0, 0, 0, 0.55),
-      rgba(0, 0, 0, 0.45)
+      rgb(0, 0, 0, 0.55),
+      rgb(0, 0, 0, 0.45)
     ),
     url("./../images/home.jpg");
   background-size: cover;
@@ -59,14 +56,14 @@
   }
 
   @container (max-width: 500px) {
-  .poster__title {
-    font-size: 2rem;
-  }
+    .poster__title {
+      font-size: 2rem;
+    }
 
-  .poster__subtitle {
-    font-size: 1.2rem;
+    .poster__subtitle {
+      font-size: 1.2rem;
+    }
   }
-}
 }
 
 @supports not (display: grid) {
