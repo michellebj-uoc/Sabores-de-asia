@@ -8,19 +8,110 @@
     <title>Sabores de Asia · Sobre las jornadas</title>
   </head>
   <body>
-    <div class="uoc-container">
-      <picture>
-        <source srcset="./assets/images/logo.png?as=webp&width=350" type="image/webp" />
-        <img src="./assets/images/logo.png?width=350" alt="Universitat Oberta de Catalunya" class="uoc-logo" />
-      </picture>
-      <h1 class="uoc-title">Sobre las jornadas</h1>
-      <p>
-        This is a starter template for the Advanced HTML and CSS Tools courses
-        from the Master's Program in Multimedia Applications and the Master's
-        Program in Web App and Website Development at the Universitat Oberta de
-        Catalunya.
+<header class="header">
+<nav class="navbar navbar-expand-lg header__nav">
+    <div class="container">
+
+      <a class="navbar-brand" href="index.html">Sabores de Asia</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="participantes.html">Ponentes</a>
+          <a class="nav-link" href="jornadas.html">Jornadas</a>
+          <a class="nav-link" href="actividades.html">Actividades</a>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<main class="articulo">
+
+  <section class="articulo__banner">
+    <img src="./assets/images/hero.jpg" alt="" class="articulo__banner-img">
+    <h1 class="articulo__banner-title">Sobre las Jornadas</h1>
+  </section>
+
+  <section class="articulo__columns">
+    <div class="col col--left">
+      <p class="lead-paragraph">
+        Durante tres días exploraremos las tradiciones culinarias de Asia a través de recetas, técnicas y demostraciones prácticas.
       </p>
     </div>
+
+    <div class="col col--right">
+      <p>
+        Las jornadas Sabores de Asia nacen con el propósito de acercar al público occidental una visión auténtica y respetuosa de las cocinas tradicionales asiáticas. Cada sesión será impartida por chefs expertos que compartirán conocimientos transmitidos de generación en generación.
+      </p>
+    </div>
+  </section>
+
+  <hr class="articulo__separator">
+
+  <section class="articulo__lista-especial">
+
+    <div class="item">
+      <div class="item__numero">1</div>
+      <div class="item__contenido">
+        <p class="item__titulo">Taller de Sushi Tradicional</p>
+        <p class="item__descripcion">Un recorrido desde la selección del arroz hasta la elaboración de makis y nigiris.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item__numero">2</div>
+      <div class="item__contenido">
+        <p class="item__titulo">Fermentación Coreana</p>
+        <p class="item__descripcion">Aprenderemos los fundamentos del kimchi y otras técnicas ancestrales.</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item__numero">3</div>
+      <div class="item__contenido">
+        <p class="item__titulo">Currys del Norte de India</p>
+        <p class="item__descripcion">Descubre cómo equilibrar especias y sabores intensos con métodos tradicionales.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <hr class="articulo__separator">
+
+  <section class="articulo__texto-final">
+    <p class="texto-destacado">
+      Una celebración del patrimonio culinario asiático a través de sus técnicas más emblemáticas.
+    </p>
+
+    <p>
+      Las jornadas no solo buscan mostrar recetas o técnicas, sino abrir una ventana a la manera en que la comida explica la historia de un pueblo. Detrás de cada preparación hay un relato de migraciones, familias y tradiciones que han resistido el paso del tiempo. En cada taller nos acercaremos a estos relatos, descubriendo cómo conviven la innovación y la fidelidad a lo ancestral en las cocinas asiáticas contemporáneas. Para muchos ponentes, cocinar no es solo un oficio: es una forma de preservar la memoria cultural de sus comunidades.
+    </p>
+  </section>
+
+  <section class="articulo__imagen-grande">
+    <img src="./assets/images/jornadas.jpg" class="imagen-grande" alt="">
+  </section>
+
+  <section class="articulo__conclusion">
+    <p>
+      A través de demostraciones en directo, conversaciones y degustaciones guiadas, los asistentes podrán experimentar la riqueza de sabores que definen la identidad culinaria de Asia. Desde la delicadeza del sushi hasta la profundidad de los currys o la expresividad de los fermentados coreanos, cada sesión está diseñada para introducir ingredientes, técnicas y modos de entender la comida que pueden transformar nuestra propia manera de cocinar. La intención es que cada participante se lleve no solo conocimientos prácticos, sino una apreciación más profunda de la diversidad gastronómica del continente.
+    </p>
+    <p>
+      También hemos reservado espacios para reflexionar sobre el impacto cultural y social de la cocina tradicional. ¿Cómo dialogan hoy en día las recetas heredadas con las nuevas generaciones? ¿Cómo se adaptan las técnicas ancestrales a ingredientes locales sin perder su esencia? Los chefs invitados compartirán sus experiencias personales, desde sus aprendizajes familiares hasta los desafíos de transmitir estos conocimientos en un mundo cada vez más globalizado. Este intercambio convierte las jornadas en un puente entre tradición y modernidad.
+    </p>
+    <p>
+      Finalmente, cada actividad está pensada para ser accesible y participativa, independientemente del nivel de experiencia culinaria. Los participantes podrán hacer preguntas, probar ingredientes poco conocidos y explorar de cerca utensilios y métodos auténticos. El objetivo es que todos encuentren inspiración para seguir experimentando en casa, manteniendo viva la curiosidad por la cocina asiática y entendiendo que detrás de cada plato hay un universo de historias, gestos y saberes compartidos.
+    </p>
+  </section>
+
+</main>
+
     <include src="./views/footer.html"></include>
     <script type="module" src="./assets/scripts/main.js"></script><!-- do not remove this line! -->
   </body>
