@@ -14,10 +14,12 @@
  * It's a best practice to use a different partial for each page
  */
 
+@use "layouts/navbar";
 @use "layouts/home";
 @use "layouts/participantes";
 @use "layouts/jornadas";
 @use "layouts/actividades";
+@use "layouts/footer";
 
 /**
  * Do NOT include anything else in this file!

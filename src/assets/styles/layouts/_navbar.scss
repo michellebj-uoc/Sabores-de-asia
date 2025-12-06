@@ -1,0 +1,72 @@
+@use "../variables";
+
+.header__nav {
+  padding: 1rem 0;
+  background-color: #ffffff;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+
+  .navbar-brand {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: variables.$primary;
+
+    &:hover {
+      color: darken(variables.$primary, 10%);
+    }
+  }
+
+  .nav-link {
+    margin-left: 1rem;
+    font-weight: 500;
+
+    &:hover {
+      color: variables.$primary;
+    }
+  }
+
+  .navbar-toggler {
+    border-color: variables.$primary;
+  }
+
+  .navbar-toggler-icon {
+    filter: invert(40%) sepia(50%) saturate(400%) hue-rotate(320deg);
+  }
+}
+
+.home .header__nav {
+  position: absolute;
+  width: 100%;
+  background-color: transparent !important;
+  border: none;
+  z-index: 10;
+
+  .nav-link,
+  .navbar-brand {
+    color: white !important;
+  }
+
+  .navbar-toggler-icon {
+    filter: invert(100%);
+  }
+}
+
+.home .header__nav .nav-link {
+  position: relative;
+  color: white !important;
+  transition: color .2s ease;
+}
+
+.home .header__nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: white;
+  transition: width .25s ease;
+}
+
+.home .header__nav .nav-link:hover::after {
+  width: 100%;
+}
