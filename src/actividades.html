@@ -8,19 +8,94 @@
     <title>Sabores de Asia · Actividades y talleres</title>
   </head>
   <body>
-    <div class="uoc-container">
-      <picture>
-        <source srcset="./assets/images/logo.png?as=webp&width=350" type="image/webp" />
-        <img src="./assets/images/logo.png?width=350" alt="Universitat Oberta de Catalunya" class="uoc-logo" />
-      </picture>
-      <h1 class="uoc-title">Actividades y talleres</h1>
-      <p>
-        This is a starter template for the Advanced HTML and CSS Tools courses
-        from the Master's Program in Multimedia Applications and the Master's
-        Program in Web App and Website Development at the Universitat Oberta de
-        Catalunya.
-      </p>
+<header class="header">
+<nav class="navbar navbar-expand-lg header__nav">
+    <div class="container">
+
+      <a class="navbar-brand" href="index.html">Sabores de Asia</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="participantes.html">Ponentes</a>
+          <a class="nav-link" href="jornadas.html">Jornadas</a>
+          <a class="nav-link" href="actividades.html">Actividades</a>
+        </div>
+      </div>
+
     </div>
+  </nav>
+</header>
+
+<main class="actividades">
+
+  <section class="actividades__hero">
+    <h1 class="actividades__hero-title">Actividades</h1>
+  </section>
+
+  <section class="actividades__grid">
+
+    <article class="actividad">
+      <img src="./assets/images/ramen.jpg" alt="" class="actividad__img">
+      <h2 class="actividad__title">Demostración de Ramen</h2>
+      <p class="actividad__desc">
+        Aprende a preparar un caldo tradicional y los fideos artesanales.
+      </p>
+    </article>
+
+    <article class="actividad">
+      <img src="./assets/images/dumplings.jpg" alt="" class="actividad__img">
+      <h2 class="actividad__title">Dumplings Regionales</h2>
+      <p class="actividad__desc">
+        Taller práctico para conocer variaciones de Japón, Corea y China.
+      </p>
+    </article>
+
+    <article class="actividad">
+      <img src="./assets/images/curry.jpg" alt="" class="actividad__img">
+      <h2 class="actividad__title">Masala y Especias</h2>
+      <p class="actividad__desc">
+        Descubre las mezclas de especias tradicionales del norte de India.
+      </p>
+    </article>
+  </section>
+
+<section class="actividades__destacado">
+  <h2>Un espacio para aprender y disfrutar</h2>
+  <p>
+    Sabores de Asia reúne tradición, técnica y creatividad para ofrecer una experiencia inmersiva
+    a todos los asistentes. Cada actividad ha sido diseñada para transmitir el valor cultural de la cocina asiática,
+    respetando su identidad y sus raíces.
+  </p>
+</section>
+
+<section class="actividades__horizontales">
+  <h2 class="actividades__horizontales-title">Charlas</h2>
+
+  <article class="hcard">
+    <img src="./assets/images/charla1.jpg" alt="" class="hcard__img">
+    <div class="hcard__contenido">
+      <h3 class="hcard__titulo">Mesa redonda: la cocina como patrimonio</h3>
+      <p>Conversación abierta con chefs sobre tradición, memoria gastronómica y futuro culinario.</p>
+    </div>
+  </article>
+
+  <article class="hcard">
+    <img src="./assets/images/charla2.jpg" alt="" class="hcard__img">
+    <div class="hcard__contenido">
+      <h3 class="hcard__titulo">Degustación guiada</h3>
+      <p>Recorrido sensorial por sabores y texturas de la cocina asiática más emblemática.</p>
+    </div>
+  </article>
+
+</section>
+
+</main>
+
     <include src="./views/footer.html"></include>
     <script type="module" src="./assets/scripts/main.js"></script><!-- do not remove this line! -->
   </body>

@@ -1,0 +1,133 @@
+@use "../variables";
+
+.actividades__hero {
+  height: 30dvh;                   
+  background: oklch(65% 0.15 25);  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 3rem;
+
+  &-title {
+    font-family: variables.$font-title;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 700;
+    color: oklch(98% 0.01 0);      
+    text-shadow: 0 0 8px rgba(0,0,0,0.3);
+  }
+}
+
+.actividades__grid {
+  max-width: 1100px;
+  margin: 0 auto 4rem auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 0 1.5rem;
+}
+
+.actividad {
+  background: white;
+  border-radius: .75rem;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+
+  &__img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  &__title {
+    font-size: 1.4rem;
+    margin: 1rem;
+    color: oklch(55% 0.14 30); 
+  }
+
+  &__desc {
+    margin: 0 1rem 1.5rem;
+    color: #444;
+  }
+
+  @container (max-width: 300px) {
+    &__title {
+      font-size: 1.2rem;
+    }
+    &__desc {
+      font-size: .9rem;
+    }
+  }
+}
+
+.actividades__destacado {
+  max-width: 900px;
+  margin: 0 auto 4rem;
+  padding: 2rem 1.5rem;
+
+  background: oklch(92% 0.03 30);
+  border-left: 6px solid oklch(60% 0.15 30);
+  border-radius: .5rem;
+
+  h2 {
+    color: variables.$primary; 
+    margin-bottom: 1rem;
+  }
+
+  p {
+    color: variables.$text-color;
+    line-height: 1.6;
+  }
+}
+
+.actividades__horizontales {
+  max-width: 1100px;
+  margin: 0 auto 4rem;
+  padding: 0 1.5rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.actividades__horizontales-title{
+  font-family: variables.$font-title;
+  font-size: 3rem;
+}
+.hcard {
+  display: flex;
+  gap: 1.5rem;
+  background: white;
+  border-radius: .75rem;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+
+  container-type: inline-size;
+
+  &__img {
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+  }
+
+  &__titulo {
+    font-size: 1.4rem;
+    margin-bottom: .5rem;
+    color: oklch(45% 0.15 30);
+  }
+
+  &__contenido {
+    padding: 1rem 1rem 1rem 0;
+  }
+
+  @container (max-width: 500px) {
+    flex-direction: column;
+
+    &__img {
+      width: 100%;
+      height: 180px;
+    }
+  }
+}
